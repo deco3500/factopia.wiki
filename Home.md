@@ -2,7 +2,7 @@ Welcome to the factopia wiki!
 
 # Team Progress Documentation
 ### 07/10/2016 
- - We have finalize the proof of concept and now impose implementation based on that.
+ - We have finalized the proof of concept and now impose implementation based on that.
  - Design and deployed important parts of application designing process, including:
 - Graphic design
 - Paper prototype
